@@ -1,5 +1,13 @@
 ## HELLO WORLD
 
+<a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=teumYee&utm_content=line">
+  <img
+    src="https://render.gitanimals.org/lines/teumYee"
+    width="600"
+    height="120"
+  />
+</a>
+
 <img src="https://images.credly.com/size/680x680/images/8cfd22ec-6218-4afc-b58c-07fc62cbc415/image.png" style="width: 200px; height: 200px;" />
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=teumYee&layout=compact&theme=tokyonight)
