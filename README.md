@@ -8,7 +8,7 @@
 
 ---
 
-## 🌱
+## 🌱 My Universe!
 
 <p align="center">
   <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=teumYee&utm_content=farm">
@@ -114,12 +114,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=teumYee&theme=tokyonight&hide_border=true&background=0B1026&ring=C4B5FD&fire=A5D8FF" alt="GitHub Streak"/>
-</p>
-
-### 📈 Activity Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=teumYee&bg_color=0b1026&color=c4b5fd&line=a5d8ff&point=ffffff&area=true&hide_border=true" alt="Activity Graph"/>
 </p>
 
 ---
